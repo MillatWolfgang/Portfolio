@@ -327,6 +327,7 @@
         width: 50%;
         flex-direction: column;
         max-width: 565px;
+        min-width: 400px;
     }
     .description a {
         margin-left: 0;
