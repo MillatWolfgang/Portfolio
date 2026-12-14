@@ -179,11 +179,10 @@
             /* Quand la case est cochée, on affiche les liens */
             #menu-toggle:checked ~ .liens {
                         display: flex;
-                    }
-                    .burger .material-symbols-outlined::before {
-                        content: "menu_open";      /* menu fermé */
-                    }
-
+            }
+            .burger .material-symbols-outlined::before {
+                content: "menu_open";      /* menu fermé */
+            }
             #menu-toggle:checked ~ .burger .material-symbols-outlined::before {
                 content: "close";      /* menu ouvert */
             }
@@ -342,11 +341,120 @@
             z-index: 1;
             border-radius: 25px;
             border: 5px dashed var(--couleurs);
+            color: var(--couleurs);
             align-self: flex-end;
             margin-left: 25%;
             padding-left: 560px;
             width: 500px;
         }
+
+        section h2, section p{
+            margin: 5px;
+        }
+        section img {
+            position: absolute;
+            width: 50px;
+            height: 200px;
+            right: 0;
+            margin-right: 75%;
+            padding-top: 150px;
+        }
+
+        .reseaux a {
+            display: inline-flex;
+            align-items: center;
+            height: 40px;
+            margin: 10px;
+            border-radius: 25px;
+            background-color: var(--couleurp);
+            color: var(--couleurf);
+            text-decoration: none;
+            white-space: nowrap;      /* le texte reste sur une ligne */
+            overflow: hidden;         /* cache le texte tant qu'il est replié */
+        }
+
+        .reseaux a i {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 10px;
+            width: 40px;
+            height: 40px;
+        }
+
+        .reseaux a span {
+            font-family: "Rubik",Helvetica;
+            font-weight: 500;
+            font-size: 10px;
+            max-width: 0;
+            opacity: 0;
+            padding-right: 0;
+            overflow: hidden;
+            transition: max-width 0.4s ease, opacity 0.3s ease, padding 0.4s ease;
+        }
+
+        .reseaux a:hover span, .reseaux a:focus-visible span {
+            color: var(--couleurs);
+            max-width: 250px;
+            opacity: 1;
+            padding-right: 20px;
+        }
+        .reseaux a:hover, .reseaux a i:hover{
+            color: var(--couleurs);
+        }
+
+        fieldset, input, textarea {
+            border-radius: 10px;
+            border: 2px dashed var(--couleurs);
+        }
+        fieldset{
+            background-color: var(--couleurpt);
+            color: var(--couleurs);
+            border-radius: 25px;
+            margin: 10px;            
+        }
+
+        from{
+            text-align: center;
+        }
+        input, textarea{
+            font-family: "Rubik",Helvetica;
+            font-weight: 500;
+            background-color: var(--couleurp);
+            color: var(--couleurf);
+            min-height: 20px;
+            height: 20px;
+            max-height: 300px;
+            min-width: 250px;
+            width: 250px;
+        }
+        textarea{
+            font-family: "Rubik",Helvetica;
+            font-weight: 500;
+            max-width: 250px;
+        }
+        input[type="submit"]{
+            cursor: pointer;
+            font-family: "Rubik",Helvetica;
+            color: var(--couleurs);
+            font-weight: 500;
+            width: 260px;
+            height: 25px;
+        }
+        input::placeholder, textarea::placeholder{
+            font-family: "Rubik",Helvetica;
+            font-weight: 500;
+            color: var(--couleurf);
+            opacity: 0.5;
+        }
+        input[type="submit"]:hover {
+            background-color: var(--couleurs);
+            color: var(--couleurp);
+            border: 4px dashed var(--couleurp);
+            font-weight: 900;
+            transition: 0.5s;
+        }
+
         @media (max-width: 1500px) {
             .contact {
                 border: 5px dashed var(--couleurs);
@@ -361,8 +469,12 @@
                 margin-top: 20px;
                 padding: 10px;
                 border-radius: 25px;
-                background-color: var(--couleurpt);
+                background-color: var(--couleurc);
                 backdrop-filter: blur(50px);
+            }
+            fieldset {
+                border-radius: 10px; 
+                margin: 5px;
             }
         }
         @media (max-width: 1000px) {
@@ -370,57 +482,6 @@
                 display: none;
             }
         }
-
-        section h2, section p{
-            margin: 5px;
-        }
-        section img {
-            position: absolute;
-            width: 50px;
-            height: 200px;
-            right: 0;
-            margin-right: 75%;
-            padding-top: 150px;
-        }
-        fieldset, input, textarea {
-            border-radius: 10px;
-            border: 2px dashed var(--couleurs);
-        }
-        from{
-            text-align: center;
-        }
-        input, textarea{
-            background-color: var(--couleurp);
-            color: var(--couleurf);
-            min-height: 20px;
-            height: 20px;
-            max-height: 300px;
-            min-width: 250px;
-            width: 250px;
-        }
-        textarea{
-            max-width: 250px;
-        }
-        input[type="submit"]{
-            cursor: pointer;
-            font-family: "Rubik",Helvetica;
-            font-weight: 500;
-            width: 260px;
-            height: 25px;
-        }
-        input::placeholder, textarea::placeholder{
-            font-family: "Rubik",Helvetica;
-            font-weight: 500;
-            color: var(--couleurf);
-            opacity: 0.5;
-        }
-        input[type="submit"]:hover {
-            background-color: var(--couleurs);
-            border: 4px dashed var(--couleurf);
-            font-weight: 900;
-            transition: 0.5s;
-        }
-
     /*/////*/
 
     footer {
