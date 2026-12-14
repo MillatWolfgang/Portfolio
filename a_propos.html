@@ -25,10 +25,32 @@
                             <li>Verifier les sources</li>
                             <li>Crée un objet/service que tout le monde voudrais</li>
                         </ul>
-                    </article>
+                </article>
                 <div class="contact">   
                     <h2>Contact :</h2>
-                    <p></p>
+                        <h3>via des réseaux :</h3>
+                            <div>
+                                <a href="index.html" target="_blank">Mail</a>
+                                <a href="index.html" target="_blank">Linkdin</a>
+                                <a href="index.html" target="_blank">GitHub</a>
+                                <a href="index.html" target="_blank">téléphone</a>
+                            </div>
+                        <from action="formulaire_remplie.html" method="get" target="_blank">
+                            <fieldset>
+                                <legend><h3>Contacter en ligne :</h3></legend>
+                                
+                                <label for="id_objet">Objet :</label><br>
+                                    <input type="text" name="objet" id="id_objet" placeholder="Votre objet principale"><br><br>
+                                <label for="id_mail">mail :</label><br>
+                                    <input type="mail" name="mail" id="id_mail" placeholder="Votre mail"><br><br>
+                                <label for="id_nom">nom :</label><br>
+                                    <input type="text" name="nom" id="id_nom" placeholder="Votre nom"><br><br>
+                                <label for="id_message">Message :</label><br>
+                                    <textarea id="id_message" placeholder="Votre message"></textarea><br><br>
+                                
+                                <input type="submit" name="Envoyer" value="Envoyer"> 
+                            </fieldset>
+                        </from>
                 </div>
             </section>
         </main>

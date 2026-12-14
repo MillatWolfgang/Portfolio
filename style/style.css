@@ -98,6 +98,16 @@
         display: block;  
     }
 
+    iframe {
+        position: fixed;
+        top: 165px;
+        left: 0;
+        width: 100%;
+        height: calc(100vh - 220px);
+        border: none;
+        display: block;
+    }
+
     /*////Menu*/
 
         nav {
@@ -201,15 +211,7 @@
         margin-left: 20%;
     }
     
-    iframe {
-        position: fixed;
-        top: 165px;
-        left: 0;
-        width: 100%;
-        height: calc(100vh - 220px);
-        border: none;
-        display: block;
-    }
+
 
     /*/////carousel projet*/
         .carousel_projet {
@@ -321,20 +323,21 @@
 
     /*/////*/
 
-    .description {
-        margin-left: 25%;
-        z-index: 2;  
-        width: 50%;
-        flex-direction: column;
-        max-width: 565px;
-        min-width: 400px;
-    }
-    .description a {
-        margin-left: 0;
-        align-self: flex-end;
-    }
+        .description {
+            margin-left: 25%;
+            z-index: 2;  
+            width: 50%;
+            flex-direction: column;
+            max-width: 565px;
+            min-width: 400px;
+        }
+        .description a {
+            margin-left: 0;
+            align-self: flex-end;
+        }
 
-    .contact {
+    /* à propos de moi */
+        .contact {
             position: absolute;
             z-index: 1;
             border-radius: 25px;
@@ -342,38 +345,83 @@
             align-self: flex-end;
             margin-left: 25%;
             padding-left: 560px;
-            width: 25%;
-            max-width: 280px;
-            height: 50%;
-    }
-    @media (max-width: 1500px) {
-        .contact {
-            border: 5px dashed var(--couleurs);
-            margin-left: 25%;
-            z-index: 2;  
-            width: 50%;
-            flex-direction: column;
-            width: 400px;
-            padding: none;
+            width: 500px;
         }
-    }
-    @media (max-width: 1000px) {
-        section img {
-            display: none;
+        @media (max-width: 1500px) {
+            .contact {
+                border: 5px dashed var(--couleurs);
+                position: relative;
+                z-index: 2;
+                box-sizing: border-box;
+                flex-direction: column;
+                display: flex;
+                width: 50%;
+                max-width: 565px;
+                min-width: 400px;
+                margin-top: 20px;
+                padding: 10px;
+                border-radius: 25px;
+                background-color: var(--couleurpt);
+                backdrop-filter: blur(50px);
+            }
         }
-    }
+        @media (max-width: 1000px) {
+            section img {
+                display: none;
+            }
+        }
 
-    section h2, section p{
-        margin: 5px;
-    }
-    section img {
-        position: absolute;
-        width: 50px;
-        height: 200px;
-        right: 0;
-        margin-right: 75%;
-        padding-top: 150px;
-    }
+        section h2, section p{
+            margin: 5px;
+        }
+        section img {
+            position: absolute;
+            width: 50px;
+            height: 200px;
+            right: 0;
+            margin-right: 75%;
+            padding-top: 150px;
+        }
+        fieldset, input, textarea {
+            border-radius: 10px;
+            border: 2px dashed var(--couleurs);
+        }
+        from{
+            text-align: center;
+        }
+        input, textarea{
+            background-color: var(--couleurp);
+            color: var(--couleurf);
+            min-height: 20px;
+            height: 20px;
+            max-height: 300px;
+            min-width: 250px;
+            width: 250px;
+        }
+        textarea{
+            max-width: 250px;
+        }
+        input[type="submit"]{
+            cursor: pointer;
+            font-family: "Rubik",Helvetica;
+            font-weight: 500;
+            width: 260px;
+            height: 25px;
+        }
+        input::placeholder, textarea::placeholder{
+            font-family: "Rubik",Helvetica;
+            font-weight: 500;
+            color: var(--couleurf);
+            opacity: 0.5;
+        }
+        input[type="submit"]:hover {
+            background-color: var(--couleurs);
+            border: 4px dashed var(--couleurf);
+            font-weight: 900;
+            transition: 0.5s;
+        }
+
+    /*/////*/
 
     footer {
         background-color: var(--couleurp);
