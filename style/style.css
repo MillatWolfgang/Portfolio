@@ -410,9 +410,14 @@
         }
         fieldset{
             background-color: var(--couleurpt);
-            /*color: var(--couleurs);*/
-            border-radius: 25px;
+            color: var(--couleurs);
+            border-radius: 15px;
             margin: 10px;            
+        }
+        @media (prefers-color-scheme: dark) {
+            fieldset{
+                color: var(--couleurp);
+            }
         }
 
         from{
@@ -470,7 +475,7 @@
                 margin-top: 20px;
                 padding: 10px;
                 border-radius: 25px;
-                background-color: var(--couleurc);
+                /*background-color: var(--couleurc);*/
                 backdrop-filter: blur(50px);
             }
             fieldset {
