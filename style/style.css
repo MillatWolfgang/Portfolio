@@ -336,28 +336,29 @@
         }
 
     /* à propos de moi */
-        .contact {
-            position: absolute;
-            z-index: 1;
-            border-radius: 25px;
-            border: 5px dashed var(--couleurs);
-            color: var(--couleurs);
-            align-self: flex-end;
-            margin-left: 25%;
-            padding-left: 560px;
-            width: 500px;
-        }
 
         section h2, section p{
             margin: 5px;
         }
         section img {
             position: absolute;
-            width: 50px;
-            height: 200px;
+            width: auto;
+            height: 450px;
             right: 0;
-            margin-right: 75%;
-            padding-top: 150px;
+            margin-left: 25%;
+            top: 100px;
+            left: -90px;
+        }
+
+        .contact {
+            position: absolute;
+            z-index: 1;
+            border-radius: 25px;
+            border: 5px dashed var(--couleurs);
+            align-self: flex-end;
+            margin-left: 25%;
+            padding-left: 560px;
+            width: 500px;        
         }
 
         .reseaux a {
@@ -409,7 +410,7 @@
         }
         fieldset{
             background-color: var(--couleurpt);
-            color: var(--couleurs);
+            /*color: var(--couleurs);*/
             border-radius: 25px;
             margin: 10px;            
         }
